@@ -4,110 +4,112 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DJ² Capital Research</title>
-<meta name="description" content="M&A and restructuring research by Davin Jain.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='4' y='44' font-family='Georgia,serif' font-size='38'%3EDJ%3C/text%3E%3C/svg%3E">
+<meta name="description" content="DJ² Capital Research: an M&A and restructuring research portfolio by Davin Jain.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cpath d=%27M14 36C14 6 50 6 50 36%27 fill=%27none%27 stroke=%27%23FF6A13%27 stroke-width=%276%27/%3E%3Crect x=%279%27 y=%2734%27 width=%2712%27 height=%2722%27 rx=%275%27 fill=%27%23FF6A13%27/%3E%3Crect x=%2743%27 y=%2734%27 width=%2712%27 height=%2722%27 rx=%275%27 fill=%27%23FF6A13%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; }
-  body { margin: 0; background: #fff; color: #1a1a1a;
-         font-family: Georgia, "Times New Roman", serif;
-         font-size: 18px; line-height: 1.55; }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
-  header { padding: 48px 0 0; }
-  h1 { font-size: 30px; font-weight: normal; margin: 0; letter-spacing: .01em; }
-  h1 a { color: inherit; text-decoration: none; }
-  .sub { color: #666; font-size: 16px; margin: 4px 0 0; }
-  nav { margin: 28px 0 0; padding-bottom: 14px; border-bottom: 1px solid #1a1a1a;
-        font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 14px; }
-  nav a { color: #666; text-decoration: none; margin-right: 22px; }
-  nav a:hover { color: #1a1a1a; }
-  nav a.active { color: #1a1a1a; font-weight: 600; }
-  main { padding: 36px 0 72px; }
-  .view { display: none; }
-  .view.active { display: block; }
-  h2 { font-size: 22px; font-weight: normal; margin: 0 0 18px; }
-  p { margin: 0 0 18px; }
-  a { color: #1a1a1a; }
-  .entry { padding: 26px 0; border-top: 1px solid #ddd; }
-  .entry:first-of-type { border-top: none; padding-top: 0; }
-  .date { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
-          font-size: 13px; color: #888; margin: 0 0 6px; }
-  .entry h3 { font-size: 21px; font-weight: normal; margin: 0 0 10px; }
-  .entry h3 a { text-decoration: none; }
-  .entry h3 a:hover { text-decoration: underline; }
-  .thumb { display: block; max-width: 340px; margin: 14px 0; border: 1px solid #ddd; line-height: 0; }
-  .thumb img { width: 100%; height: auto; }
-  .more { font-size: 16px; }
-  details { border-top: 1px solid #ddd; margin-top: 36px; padding-top: 18px; }
-  summary { cursor: pointer; font-size: 19px; }
-  details ul { margin: 0 0 18px; padding-left: 22px; }
-  footer { border-top: 1px solid #ddd; padding: 22px 0 44px;
-           font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
-           font-size: 13px; color: #888; }
-  footer a { color: #666; }
-  footer p { margin: 0 0 6px; }
-  @media (max-width: 520px) {
-    body { font-size: 17px; }
-    header { padding-top: 32px; }
-    h1 { font-size: 26px; }
-  }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #000; font-family: "EB Garamond", Garamond, Georgia, serif; font-size: 20px; line-height: 1.6; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+header { padding-top: 40px; padding-bottom: 24px; text-align: center; }
+h1 { font-weight: 500; font-size: 44px; letter-spacing: 0.01em; margin: 0 20px; }
+h1 a { color: #000; text-decoration: none; }
+h1 .logo { display: block; width: 280px; max-width: 70%; height: auto; margin: 0 auto 8px; }
+nav a { color: #000; text-decoration: none; margin: 0 14px; font-size: 18px; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: 1px solid transparent; }
+nav a:hover, nav a.active { border-bottom-color: #000; }
+main { padding-top: 40px; padding-bottom: 96px; }
+.view { display: none; border-top: 1px solid #000; padding-top: 40px; }
+.view.active { display: block; }
+h2 { font-weight: 500; font-size: 28px; margin: 0 16px 20px; }
+p { margin: 0 16px 20px; }
+.muted { font-style: italic; }
+details.creator { border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 18px 0; margin-top: 40px; }
+details.creator summary { cursor: pointer; list-style: none; font-size: 22px; font-weight: 500; display: flex; justify-content: space-between; align-items: center; }
+details.creator summary::-webkit-details-marker { display: none; }
+details.creator summary::after { content: ""; width: 9px; height: 9px; border-right: 1.5px solid #000; border-bottom: 1.5px solid #000; transform: rotate(45deg); margin-right: 4px; transition: transform 0.2s; }
+details.creator[open] summary::after { transform: rotate(225deg); }
+details.creator p { margin: 14px 0; }
+details.creator ul { margin: 8px 0; padding-left: 24px; }
+details.creator a { color: #000; text-decoration: none; border-bottom: 1px solid #000; margin-left: 14px; padding-bottom: 4px; }
+footer { padding-bottom: 48px; font-size: 16px; }
+footer .inner { border-top: 1px solid #000; padding-top: 32px; }
+.powered { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
+.powered img { height: 26px; width: auto; display: block; }
+.links { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: baseline; }
+.links a { color: #000; text-decoration: none; border-bottom: 1px solid #000; padding-bottom: 4px; }
+.links span { white-space: nowrap; }
+.mark { font-weight: 500; letter-spacing: 0.02em; }
+.issue { border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 28px 0 28px; }
+.thumb { display: block; width: 100%; max-width: 420px; margin: 10px 20px 24px; border: 1px solid #000; line-height: 0; }
+.thumb img { width: 100%; height: auto; display: block; }
+.thumb:hover { opacity: 0.88; }
+.issue-date { font-size: 16px; letter-spacing: 0.08em; margin: 0 8px 12px; }
+.issue-no { font-size: 16px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 4px 8px; }
+.issue h3 { font-weight: 500; font-size: 28px; margin: 0 12px 12px; }
+.issue h3 a, .issue-link a { color: #000; text-decoration: none; border-bottom: 1px solid #000; padding-bottom: 5px; }
+@media (max-width: 520px) { body { font-size: 18px; } h1 { font-size: 34px; } header { padding-top: 48px; } nav a { margin: 0 9px; font-size: 16px; } main { padding-top: 32px; padding-bottom: 48px; } footer { padding-bottom: 32px; } .thumb { width: auto; margin: 10px 0 24px; } .powered { gap: 14px; } }
 </style>
 </head>
 <body>
-<div class="wrap">
 <header>
-  <h1><a href="#about">DJ² Capital Research</a></h1>
-  <p class="sub">M&amp;A and restructuring research by Davin Jain</p>
-  <nav>
-    <a href="#about" data-view="about">About</a><a href="#portfolio" data-view="portfolio">Portfolio</a><a href="#projects" data-view="projects">Projects</a>
-  </nav>
+<h1><a href="#about" aria-label="DJ² Capital Research"><svg class="logo" viewBox="0 0 800 515" role="img" aria-label="DJ² Capital Research" xmlns="http://www.w3.org/2000/svg"><g fill="#FF6A13"><rect x="330" y="42" width="30" height="45" rx="10" /><rect x="440" y="42" width="30" height="45" rx="10" /></g><path d="M345 50 A55 42 0 0 1 455 50" fill="none" stroke="#FF6A13" stroke-width="10" stroke-linecap="round" /><g fill="#111" font-family="'EB Garamond', Garamond, Georgia, serif"><text x="170" y="395" font-size="318" font-weight="600">DJ</text><text x="526" y="258" font-size="150" font-weight="600">2</text><text x="5" y="509" font-size="48" font-weight="500" textLength="790" lengthAdjust="spacing">CAPITAL RESEARCH</text></g></svg></a></h1>
+<nav><a href="#about" data-view="about">About</a><a href="#portfolio" data-view="portfolio">Portfolio</a><a href="#projects" data-view="projects">Projects</a></nav>
 </header>
 <main>
 <section class="view" id="about">
-  <p>DJ² Capital Research is a research portfolio. My research is primarily in where my interests lie: M&amp;A and restructuring. I leverage AI to build valuations, slides and financial analysis. The prompt engineering is my own.</p>
-  <p>I started this after learning the theory and fundamentals of finance, to apply these concepts to the kind of work I&rsquo;ll likely see in the industry. Taking an Excel with AI course and having conversations with AI engineers in the fintech space sparked my interest in building this project.</p>
-  <p>It&rsquo;s one side of my preparation for investment banking, and more of a passion project. It&rsquo;s also a way to build skills that carry over: prompt engineering, AI in Excel and PowerPoint, web design, investment analysis and presentation building.</p>
-  <p>The other side is studying theory through a traditional investment banking recruitment lens.</p>
-  <p><em><strong>For clarity: the slides are created through AI research that I prompt, using real, sourced data. The investment recommendations based on the analysis are purely my own.</strong></em></p>
-  <details>
-    <summary>About me</summary>
-    <p style="margin-top:16px">I&rsquo;m Davin, a freshman studying finance and accounting at NYU Stern (Class of 2030). I&rsquo;m deeply interested in pursuing investment banking, and specifically passionate about M&amp;A and restructuring.</p>
-    <p>I&rsquo;m originally from Toronto, Canada.</p>
-    <p>Outside of school, I love:</p>
-    <ul>
-      <li>Rowing</li>
-      <li>Skiing</li>
-      <li>Golfing</li>
-      <li>Pickleball</li>
-      <li>Duplicate bridge</li>
-      <li>Watching the Toronto Maple Leafs, Toronto Raptors, and Cincinnati Bengals</li>
-    </ul>
-    <p>Contact me: <a href="https://www.linkedin.com/in/davinjain/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:davinjain@stern.nyu.edu">davinjain@stern.nyu.edu</a></p>
-  </details>
+<h2>About DJ<sup>2</sup> Capital Research + AI Integration</h2>
+<p>DJ<sup>2</sup> Capital Research is a research portfolio. My research is primarily in where my interests lie: M&amp;A and restructuring. I leverage AI to build valuations, slides and financial analysis. The prompt engineering is my own.</p>
+<p>I started this after learning the theory and fundamentals of finance, to apply these concepts to the kind of work I&rsquo;ll likely see in the industry. Taking an Excel with AI course and having conversations with AI engineers in the fintech space sparked my interest in building this project.</p>
+<p>It&rsquo;s one side of my preparation for investment banking, and more of a passion project. It&rsquo;s also a way to build skills that carry over: prompt engineering, AI in Excel and PowerPoint, web design, investment analysis and presentation building.</p>
+<p>The other side is studying theory through a traditional investment banking recruitment lens.</p>
+<p><em><strong>For clarity: the slides are created through AI research that I prompt, using real, sourced data. The investment recommendations based on the analysis are purely my own.</strong></em></p>
+<details class="creator">
+<summary>About Me</summary>
+<p>I&rsquo;m Davin, a freshman studying finance and accounting at NYU Stern (Class of 2030). I&rsquo;m deeply interested in pursuing investment banking, and specifically passionate about M&amp;A and restructuring.</p>
+<p>I&rsquo;m originally from Toronto, Canada.</p>
+<p>Outside of school, I love:</p>
+<ul>
+<li>Rowing</li>
+<li>Skiing</li>
+<li>Golfing</li>
+<li>Pickleball</li>
+<li>Duplicate bridge</li>
+<li>Watching the Toronto Maple Leafs, Toronto Raptors, and Cincinnati Bengals</li>
+</ul>
+<p class="contact">Contact me: <a href="https://www.linkedin.com/in/davinjain/" target="_blank" rel="noopener">LinkedIn</a> <a href="mailto:davinjain@stern.nyu.edu">davinjain@stern.nyu.edu</a></p>
+</details>
 </section>
 <section class="view" id="portfolio">
-  <div class="entry">
-    <p class="date">Issue 01 · November 17, 2026</p>
-    <h3><a href="issue-01-eqb-pc-financial.pdf" target="_blank" rel="noopener">EQB x PC Financial</a></h3>
-    <a class="thumb" href="issue-01-eqb-pc-financial.pdf" target="_blank" rel="noopener"><img src="issue-01-cover.png" alt="Issue 01 cover: EQB x PC Financial"></a>
-    <p>EQB Inc.&rsquo;s acquisition of PC Financial from Loblaw: transaction, valuation and early results. Announced December 3, 2025; closed July 1, 2026.</p>
-    <p class="more"><a href="issue-01-eqb-pc-financial.pdf" target="_blank" rel="noopener">Read the deck (PDF)</a></p>
-  </div>
+<h2>Portfolio</h2>
+<div class="issue">
+<p class="issue-no">Issue 01</p>
+<p class="issue-date">November 17, 2026</p>
+<h3><a href="issue-01-eqb-pc-financial.pdf" target="_blank" rel="noopener">EQB x PC Financial</a></h3>
+<a class="thumb" href="issue-01-eqb-pc-financial.pdf" target="_blank" rel="noopener" aria-label="Open Issue 01 (PDF): EQB x PC Financial"><img src="issue-01-cover.png" alt="Issue 01 cover: EQB x PC Financial"></a>
+<p>EQB Inc.&rsquo;s acquisition of PC Financial from Loblaw: transaction, valuation and early results. Announced December 3, 2025; closed July 1, 2026.</p>
+</div>
 </section>
 <section class="view" id="projects">
-  <div class="entry">
-    <p class="date">December 12, 2026</p>
-    <h3><a href="menu-margin.html" target="_blank" rel="noopener">Menu Margin</a></h3>
-    <a class="thumb" href="menu-margin.html" target="_blank" rel="noopener"><img src="menu-margin-cover.png" alt="Menu Margin"></a>
-    <p>A tool that helps decide whether to keep, reprice or remove a menu item, based on sales and cost data. Built on what I learned in STAT-UB 1 at Stern.</p>
-    <p class="more"><a href="menu-margin.html" target="_blank" rel="noopener">Open Menu Margin</a></p>
-  </div>
+<h2>Projects</h2>
+<div class="issue">
+<p class="issue-no">Interactive tool</p>
+<p class="issue-date">December 12, 2026</p>
+<h3><a href="menu-margin.html" target="_blank" rel="noopener">Menu Margin</a></h3>
+<a class="thumb" href="menu-margin.html" target="_blank" rel="noopener" aria-label="Open Menu Margin"><img src="menu-margin-cover.png" alt="Menu Margin homepage"></a>
+<p>A tool that helps decide whether to keep, reprice or remove a menu item, based on sales and cost data. Built on what I learned in STAT-UB 1 at Stern.</p>
+<p class="issue-link"><a href="menu-margin.html" target="_blank" rel="noopener">Open Menu Margin</a></p>
+</div>
 </section>
 </main>
 <footer>
-  <p><a href="https://www.linkedin.com/in/davinjain/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:davinjain@stern.nyu.edu">davinjain@stern.nyu.edu</a></p>
-  <p>© 2026 DJ² Capital Research. Not investment advice.</p>
-</footer>
+<div class="inner">
+<div class="powered"><span>Assisted by</span> <img src="claude-logo.png" alt="Claude"> <img src="muse-logo.png" alt="Muse"></div>
+<p class="links"><a href="https://www.linkedin.com/in/davinjain/" target="_blank" rel="noopener">LinkedIn</a> <a href="mailto:davinjain@stern.nyu.edu">davinjain@stern.nyu.edu</a> <span>Last updated: 12/12/2026</span></p>
+&copy; 2026 DJ<sup>2</sup> Capital Research&nbsp;|&nbsp;For informational and educational purposes only. Not investment advice.
 </div>
+</footer>
 <script>
 var views = ["about", "portfolio", "projects"];
 function show() {
