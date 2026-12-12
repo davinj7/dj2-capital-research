@@ -1203,7 +1203,7 @@ const num1 = v => num(v, 1).replace("-", "−"), num2 = v => num(v, 2).replace("
 const HA = "H<sub>A</sub>";
 const ERRORS_LINE = `A <b>Type I error</b> would be rejecting ${H0_TEXT()} when it is true: saying orders with this item carry a different amount of margin when they do not. A <b>Type II error</b> would be not rejecting ${H0_TEXT()} when ${HA} is true: missing a real difference.`;
 function H0_TEXT() { return "H<sub>0</sub>"; }
-const DISCLAIMER = "This is a student learning project. Results are estimates based on the data and assumptions shown. Check them before making real menu decisions. Not financial advice.";
+const DISCLAIMER = "Estimates based on the data and assumptions shown.";
 
 /* ---------- Ingredient overlap ----------
    The cost of the ingredients in each serving is ALREADY inside the margin m, so it is never
@@ -1711,7 +1711,7 @@ function renderHome() {
       <p class="lede">Decide whether to keep, reprice or remove a menu item, accounting for customers switching, lost baskets and unique ingredients.</p>
       <div class="actions"><button id="homeSample" class="primary" type="button">Try the sample data</button><button id="homeAdd" type="button">Add your data</button></div>
       <p class="muted">The sample restaurant is made up.${state.sample ? "" : " Opening it replaces the data you loaded."}</p>
-      <p class="byline">Davin Jain, NYU Stern<br>Student project, not financial advice.</p>
+      <p class="byline">Davin Jain, NYU Stern</p>
     </div>
     <div class="preview">
       <p><span class="tag">Sample result</span><span class="muted">made-up data</span></p>
@@ -2632,7 +2632,7 @@ async function runTests() {
   test("Display", "Footer and disclaimer are present", () => {
     const foot = document.querySelector("main > footer");
     state.key = "seafood risotto"; renderRecommendation(); renderAssumptions();
-    const has = id => $(id).textContent.includes("student learning project") && $(id).textContent.includes("Not financial advice");
+    const has = id => $(id).textContent.includes("Estimates based on the data");
     const ok = !!foot && !foot.closest(".view") && foot.textContent.includes("Davin Jain") && foot.textContent.includes("not financial advice") && has("view-recommendation") && has("view-assumptions");
     return [ok, "Footer is outside the pages, so it shows on all of them; the disclaimer is on Recommendation and Assumptions."];
   });
@@ -2717,7 +2717,7 @@ async function runTests() {
   }));
   test("Homepage", "Disclaimer, author and sample label are shown", () => onHome(el => {
     const t = el.querySelector(".intro").textContent;
-    return [t.includes("Davin Jain") && t.includes("not financial advice") && t.includes("made up") && t.includes("Sample result"), "All appear at the top of the homepage."];
+    return [t.includes("Davin Jain") && t.includes("made up") && t.includes("Sample result"), "All appear at the top of the homepage."];
   }));
   test("Homepage", "Preview numbers match the sample calculations", () => onHome(el => {
     const r = analyze("s.csv", toBytes(SAMPLE.sales), "c.csv", toBytes(SAMPLE.costs));
