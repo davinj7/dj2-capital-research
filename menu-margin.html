@@ -258,7 +258,7 @@ svg .fit{pointer-events:none}
       </button>
     </div>
     <nav id="tabs" role="tablist"></nav>
-    <p class="privacy muted">Everything is calculated in your browser. Your files are not sent anywhere.</p>
+    <p class="privacy muted">Your files stay on this device. Nothing gets uploaded.</p>
   </header>
 
   <main>
@@ -328,7 +328,7 @@ svg .fit{pointer-events:none}
         <div id="testOut" aria-live="polite"></div>
       </section>
     </div>
-    <footer>Made by Davin Jain · For learning only — not financial advice.</footer>
+    <footer>© 2026 Davin Jain. Student project, not financial advice.</footer>
   </main>
 </div>
 
@@ -1711,7 +1711,7 @@ function renderHome() {
       <p class="lede">Decide whether to keep, reprice or remove a menu item, accounting for customers switching, lost baskets and unique ingredients.</p>
       <div class="actions"><button id="homeSample" class="primary" type="button">Try the sample data</button><button id="homeAdd" type="button">Add your data</button></div>
       <p class="muted">The sample restaurant is made up.${state.sample ? "" : " Opening it replaces the data you loaded."}</p>
-      <p class="byline">Made by Davin Jain<br>For learning only — not financial advice.</p>
+      <p class="byline">Davin Jain, NYU Stern<br>Student project, not financial advice.</p>
     </div>
     <div class="preview">
       <p><span class="tag">Sample result</span><span class="muted">made-up data</span></p>
@@ -1752,7 +1752,7 @@ function renderHome() {
       <dt>Unique and shared ingredients</dt><dd>An ingredient only this item uses can stop being bought. Shared ones still have to be.</dd>
       <dt>Uncertainty</dt><dd>Confidence intervals, a bootstrap simulation and a two-means hypothesis test, at introductory-statistics level.</dd>
     </dl>
-    <p class="privacy-line">Everything is calculated in your browser. Your files are not sent anywhere.</p>
+    <p class="privacy-line">Your files stay on this device. Nothing gets uploaded.</p>
   </section>`;
   $("homeChart").innerHTML = miniChart(items, item.key, Math.max(280, $("homeChart").clientWidth || 560));
   $("homeSample").onclick = () => { if (!state.sample) loadSample(); go("overview"); };
@@ -2633,7 +2633,7 @@ async function runTests() {
     const foot = document.querySelector("main > footer");
     state.key = "seafood risotto"; renderRecommendation(); renderAssumptions();
     const has = id => $(id).textContent.includes("student learning project") && $(id).textContent.includes("Not financial advice");
-    const ok = !!foot && !foot.closest(".view") && foot.textContent.includes("Made by Davin Jain · For learning only — not financial advice.") && has("view-recommendation") && has("view-assumptions");
+    const ok = !!foot && !foot.closest(".view") && foot.textContent.includes("Davin Jain") && foot.textContent.includes("not financial advice") && has("view-recommendation") && has("view-assumptions");
     return [ok, "Footer is outside the pages, so it shows on all of them; the disclaimer is on Recommendation and Assumptions."];
   });
 
@@ -2717,7 +2717,7 @@ async function runTests() {
   }));
   test("Homepage", "Disclaimer, author and sample label are shown", () => onHome(el => {
     const t = el.querySelector(".intro").textContent;
-    return [t.includes("Made by Davin Jain") && t.includes("For learning only — not financial advice") && t.includes("made up") && t.includes("Sample result"), "All appear at the top of the homepage."];
+    return [t.includes("Davin Jain") && t.includes("not financial advice") && t.includes("made up") && t.includes("Sample result"), "All appear at the top of the homepage."];
   }));
   test("Homepage", "Preview numbers match the sample calculations", () => onHome(el => {
     const r = analyze("s.csv", toBytes(SAMPLE.sales), "c.csv", toBytes(SAMPLE.costs));
