@@ -55,7 +55,7 @@ footer .inner { border-top: 1px solid #000; padding-top: 32px; }
 <body>
 <header>
 <h1><a href="#about" aria-label="DJ² Capital Research"><svg class="logo" viewBox="0 0 800 515" role="img" aria-label="DJ² Capital Research" xmlns="http://www.w3.org/2000/svg"><g fill="#FF6A13"><rect x="330" y="42" width="30" height="45" rx="10" /><rect x="440" y="42" width="30" height="45" rx="10" /></g><path d="M345 50 A55 42 0 0 1 455 50" fill="none" stroke="#FF6A13" stroke-width="10" stroke-linecap="round" /><g fill="#111" font-family="'EB Garamond', Garamond, Georgia, serif"><text x="170" y="395" font-size="318" font-weight="600">DJ</text><text x="526" y="258" font-size="150" font-weight="600">2</text><text x="5" y="509" font-size="48" font-weight="500" textLength="790" lengthAdjust="spacing">CAPITAL RESEARCH</text></g></svg></a></h1>
-<nav><a href="#about" data-view="about">About</a><a href="#portfolio" data-view="portfolio">Portfolio</a></nav>
+<nav><a href="#about" data-view="about">About</a><a href="#portfolio" data-view="portfolio">Portfolio</a><a href="#projects" data-view="projects">Projects</a></nav>
 </header>
 <main>
 <section class="view" id="about">
@@ -91,16 +91,27 @@ footer .inner { border-top: 1px solid #000; padding-top: 32px; }
 <p>EQB Inc.&rsquo;s acquisition of PC Financial from Loblaw: transaction, valuation and early results. Announced December 3, 2025; closed July 1, 2026.</p>
 </div>
 </section>
+<section class="view" id="projects">
+<h2>Projects</h2>
+<div class="issue">
+<p class="issue-no">Interactive tool</p>
+<p class="issue-date">December 12, 2026</p>
+<h3><a href="menu-margin.html">Menu Margin</a></h3>
+<a class="thumb" href="menu-margin.html" aria-label="Open Menu Margin"><img src="menu-margin-cover.png" alt="Menu Margin homepage"></a>
+<p>Should a restaurant keep, reprice or remove a menu item? Menu Margin works it out from sales and cost data, accounting for customers switching to another item, customers leaving with the rest of their order, and ingredients used by no other item. Every calculation is shown step by step under &ldquo;See our work,&rdquo; using statistics from my STAT-UB 1 course at Stern. Everything runs in your browser; your files are not sent anywhere. For learning only, not financial advice.</p>
+<p class="issue-link"><a href="menu-margin.html">Open Menu Margin</a></p>
+</div>
+</section>
 </main>
 <footer>
 <div class="inner">
 <div class="powered"><span>Assisted by</span> <img src="claude-logo.png" alt="Claude"> <img src="muse-logo.png" alt="Muse"></div>
-<p class="links"><a href="https://www.linkedin.com/in/davinjain/" target="_blank" rel="noopener">LinkedIn</a> <a href="mailto:davinjain@stern.nyu.edu">davinjain@stern.nyu.edu</a> <span>Last updated: 11/17/2026</span></p>
+<p class="links"><a href="https://www.linkedin.com/in/davinjain/" target="_blank" rel="noopener">LinkedIn</a> <a href="mailto:davinjain@stern.nyu.edu">davinjain@stern.nyu.edu</a> <span>Last updated: 12/12/2026</span></p>
 &copy; 2026 DJ<sup>2</sup> Capital Research&nbsp;|&nbsp;For informational and educational purposes only. Not investment advice.
 </div>
 </footer>
 <script>
-var views = ["about", "portfolio"];
+var views = ["about", "portfolio", "projects"];
 function show() {
   var h = (location.hash || "").replace("#", "");
   if (views.indexOf(h) === -1) h = "about";
