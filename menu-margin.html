@@ -328,7 +328,7 @@ svg .fit{pointer-events:none}
         <div id="testOut" aria-live="polite"></div>
       </section>
     </div>
-    <footer>© 2026 Davin Jain. Student project, not financial advice.</footer>
+    <footer>© 2026 Davin Jain</footer>
   </main>
 </div>
 
@@ -2633,7 +2633,7 @@ async function runTests() {
     const foot = document.querySelector("main > footer");
     state.key = "seafood risotto"; renderRecommendation(); renderAssumptions();
     const has = id => $(id).textContent.includes("Estimates based on the data");
-    const ok = !!foot && !foot.closest(".view") && foot.textContent.includes("Davin Jain") && foot.textContent.includes("not financial advice") && has("view-recommendation") && has("view-assumptions");
+    const ok = !!foot && !foot.closest(".view") && foot.textContent.includes("Davin Jain") && has("view-recommendation") && has("view-assumptions");
     return [ok, "Footer is outside the pages, so it shows on all of them; the disclaimer is on Recommendation and Assumptions."];
   });
 
